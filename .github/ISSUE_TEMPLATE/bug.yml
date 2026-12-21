@@ -1,0 +1,22 @@
+name: Bug
+description: Something is wrong or shows a wrong price
+labels: [bug]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options: [iOS, Android, Web]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Device, browser or app version, price area (DK1/DK2). No tokens or meter IDs.
